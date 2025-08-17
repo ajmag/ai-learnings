@@ -1,0 +1,12 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+# data & models
+datasets/
+models/
+reports/*.json
+# editors
+.vscode/
+.ipynb_checkpoints/
